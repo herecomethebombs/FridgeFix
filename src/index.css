@@ -1,0 +1,171 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-light-primary: #006C49;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #10B981;
+  --color-light-on-primary-container: #00422B;
+  --color-light-secondary: #9D4300;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FD761A;
+  --color-light-on-secondary-container: #5C2400;
+  --color-light-tertiary: #855300;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #E29100;
+  --color-light-on-tertiary-container: #523200;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F4FBF4;
+  --color-light-on-background: #161D19;
+  --color-light-surface: #F4FBF4;
+  --color-light-surface-dim: #D4DCD5;
+  --color-light-surface-bright: #F4FBF4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EEF6EE;
+  --color-light-surface-container: #E8F0E9;
+  --color-light-surface-container-high: #E3EAE3;
+  --color-light-surface-container-highest: #DDE4DD;
+  --color-light-on-surface: #161D19;
+  --color-light-surface-variant: #D7E6DB;
+  --color-light-on-surface-variant: #3C4A42;
+  --color-light-outline: #6C7A71;
+  --color-light-outline-variant: #BBCABF;
+  --color-light-inverse-surface: #2B322D;
+  --color-light-inverse-on-surface: #EBF3EB;
+  --color-light-inverse-primary: #4EDEA3;
+
+  --color-dark-primary: #4EDEA3;
+  --color-dark-on-primary: #003824;
+  --color-dark-primary-container: #10B981;
+  --color-dark-on-primary-container: #00422B;
+  --color-dark-secondary: #FFB690;
+  --color-dark-on-secondary: #552100;
+  --color-dark-secondary-container: #EC6A06;
+  --color-dark-on-secondary-container: #421800;
+  --color-dark-tertiary: #FFB95F;
+  --color-dark-on-tertiary: #472A00;
+  --color-dark-tertiary-container: #E29100;
+  --color-dark-on-tertiary-container: #523200;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #0E1511;
+  --color-dark-on-background: #DDE4DD;
+  --color-dark-surface: #0E1511;
+  --color-dark-surface-dim: #0E1511;
+  --color-dark-surface-bright: #343B36;
+  --color-dark-surface-container-lowest: #09100C;
+  --color-dark-surface-container-low: #161D19;
+  --color-dark-surface-container: #1A211D;
+  --color-dark-surface-container-high: #242C27;
+  --color-dark-surface-container-highest: #2F3632;
+  --color-dark-on-surface: #DDE4DD;
+  --color-dark-surface-variant: #3C4A42;
+  --color-dark-on-surface-variant: #BBCABF;
+  --color-dark-outline: #86948A;
+  --color-dark-outline-variant: #3C4A42;
+  --color-dark-inverse-surface: #DDE4DD;
+  --color-dark-inverse-on-surface: #2B322D;
+  --color-dark-inverse-primary: #006C49;
+
+  --font-headline: "Red Hat Text", "Noto Color Emoji", sans-serif;
+  --font-body: "Instrument Sans", "Noto Color Emoji", sans-serif;
+  --font-label: "Instrument Sans", "Noto Color Emoji", sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 16px;
+
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 34px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 22px;
+  --text-headline-lg-mobile--line-height: 28px;
+  --text-headline-lg-mobile--letter-spacing: -0.2px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 20px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.15px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 16px;
+  --text-headline-sm--line-height: 22px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 500;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+/* Custom sleek scrollbar for dark emerald containers */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3C4A42;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4EDEA3;
+}

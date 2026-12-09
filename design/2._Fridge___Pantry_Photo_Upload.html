@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2. Fridge &amp; Pantry Photo Upload — PantryLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27d0f912626fa3fe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#10B981',
+        'light-on-primary-container': '#00422B',
+        'light-secondary': '#9D4300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD761A',
+        'light-on-secondary-container': '#5C2400',
+        'light-tertiary': '#855300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E29100',
+        'light-on-tertiary-container': '#523200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FBF4',
+        'light-on-background': '#161D19',
+        'light-surface': '#F4FBF4',
+        'light-surface-dim': '#D4DCD5',
+        'light-surface-bright': '#F4FBF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF6EE',
+        'light-surface-container': '#E8F0E9',
+        'light-surface-container-high': '#E3EAE3',
+        'light-surface-container-highest': '#DDE4DD',
+        'light-on-surface': '#161D19',
+        'light-surface-variant': '#D7E6DB',
+        'light-on-surface-variant': '#3C4A42',
+        'light-outline': '#6C7A71',
+        'light-outline-variant': '#BBCABF',
+        'light-inverse-surface': '#2B322D',
+        'light-inverse-on-surface': '#EBF3EB',
+        'light-inverse-primary': '#4EDEA3',
+        'dark-primary': '#4EDEA3',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#10B981',
+        'dark-on-primary-container': '#00422B',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#EC6A06',
+        'dark-on-secondary-container': '#421800',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#E29100',
+        'dark-on-tertiary-container': '#523200',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1511',
+        'dark-on-background': '#DDE4DD',
+        'dark-surface': '#0E1511',
+        'dark-surface-dim': '#0E1511',
+        'dark-surface-bright': '#343B36',
+        'dark-surface-container-lowest': '#09100C',
+        'dark-surface-container-low': '#161D19',
+        'dark-surface-container': '#1A211D',
+        'dark-surface-container-high': '#242C27',
+        'dark-surface-container-highest': '#2F3632',
+        'dark-on-surface': '#DDE4DD',
+        'dark-surface-variant': '#3C4A42',
+        'dark-on-surface-variant': '#BBCABF',
+        'dark-outline': '#86948A',
+        'dark-outline-variant': '#3C4A42',
+        'dark-inverse-surface': '#DDE4DD',
+        'dark-inverse-on-surface': '#2B322D',
+        'dark-inverse-primary': '#006C49',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Red Hat Text"', '"Noto Color Emoji"', 'sans-serif'],
+        'body': ['"Instrument Sans"', '"Noto Color Emoji"', 'sans-serif'],
+        'label': ['"Instrument Sans"', '"Noto Color Emoji"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Color+Emoji&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-dark-surface border-x border-dark-outline-variant">
+
+    <!-- Sticky Contextual Brand Header -->
+    <header class="sticky top-0 z-10 bg-dark-surface-container-low border-b border-dark-outline-variant px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm pb-gutter-xs border-b border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded border border-dark-primary bg-dark-primary-container/20 flex items-center justify-center" aria-hidden="true">
+            <span class="material-symbols-outlined text-[18px] text-dark-primary">kitchen</span>
+          </div>
+          <span class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">PantryLens</span>
+        </div>
+        <span class="font-body text-label-sm text-dark-primary" data-design-text-token="label-sm">STEP 2 OF 3</span>
+      </div>
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Back to preferences" onclick="window.location.href=&#39;../01-preferences-pantry/PreferencesAndPantry.html&#39;" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        </button>
+        <span class="font-body text-label-sm text-dark-on-surface-variant uppercase" data-design-text-token="label-sm">KITCHEN PHOTOS</span>
+        <span class="w-8" aria-hidden="true"></span>
+      </div>
+      <div class="grid grid-cols-3 gap-gutter-xs" aria-label="Progress: step 2 of 3">
+        <div class="h-1.5 rounded-full bg-dark-primary"></div>
+        <div class="h-1.5 rounded-full bg-dark-primary"></div>
+        <div class="h-1.5 rounded-full bg-dark-surface-variant"></div>
+      </div>
+      <h1 class="font-headline text-headline-lg-mobile text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+        Snap your fridge or pantry 📸
+      </h1>
+    </header>
+
+    <!-- Main Upload Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Multi-photo guidance callout -->
+      <section aria-label="Photo guidance" class="rounded-lg bg-dark-surface-container border border-dark-secondary/40 p-gutter-md flex items-start gap-gutter-md">
+        <span class="font-body text-headline-md shrink-0" aria-hidden="true">💡</span>
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-sm text-dark-secondary" data-design-text-token="headline-sm">
+            Pro tip: More angles = better recipes!
+          </h2>
+          <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+            Snap 2–3 photos (like your fridge door, crisper drawer, or spice shelf) so nothing tasty gets overlooked.
+          </p>
+        </div>
+      </section>
+
+      <!-- Primary Upload Dropzone -->
+      <section aria-labelledby="upload-heading" class="flex flex-col gap-gutter-sm">
+        <h2 id="upload-heading" class="sr-only">Upload photo area</h2>
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="w-full rounded-lg bg-dark-surface-container-low border-2 border-dashed border-dark-primary/50 p-gutter-xl flex flex-col items-center justify-center gap-gutter-md text-center cursor-pointer hover:bg-dark-surface-container">
+          <div class="w-12 h-12 rounded-full bg-dark-primary/15 border border-dark-primary/40 flex items-center justify-center">
+            <span class="material-symbols-outlined text-[24px] text-dark-primary" aria-hidden="true">add_a_photo</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">Take or upload a photo</span>
+            <span class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">Messy fridges totally welcome 😄</span>
+          </div>
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-primary text-dark-on-primary font-body text-label-md">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">photo_camera</span>
+              <span data-design-text-token="label-md">Camera</span>
+            </button>
+            <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md hover:bg-dark-surface-container-high">
+              <span class="material-symbols-outlined text-[16px]" aria-hidden="true">photo_library</span>
+              <span data-design-text-token="label-md">Library</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Added Photos + Suggested Extra Context Slots -->
+      <section aria-labelledby="photos-list-heading" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="photos-list-heading" class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">
+            Your photos &amp; bonus angles
+          </h2>
+          <span id="photo-counter-label" class="font-body text-label-sm text-dark-primary" data-design-text-token="label-sm">1 ADDED</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md" id="photo-grid">
+          <!-- Uploaded fridge photo -->
+          <article class="rounded-lg bg-dark-surface-container-low border border-dark-primary p-gutter-sm flex flex-col gap-gutter-sm">
+            <div class="h-28 rounded overflow-hidden border border-dark-outline-variant relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1rQ6wQnL6Ixcdyvs8lfIBIstIGiL8nZ8IdJtdKh15Xv38oDWpuRj6xzdnL9W8EuxWPHYBsvw1rDk4mQTQcA3BTp4fEtPHfhzqM6Gkh9Z08gOJvV89XSCgL8OnnKKBHdsRqyCB-ea95FUWM_QWocwdzKV9_N-KGnmmQSnBs8ej3Ug0ZdqNcgiHUNpBFNDGA24q5844SOxMdWCuqyEi7OQxoUIomOrsxgWPIbzt4c0gmMiKDNAagtFJ3DqOr7sqZ40" alt="Open refrigerator shelf with spinach, eggs, cherry tomatoes, feta, and tortillas" class="w-full h-full object-cover" data-stitch-original-src="04f8d7fddfb8759a===../../images/fridge_contents_photo.jpg">
+              <button type="button" aria-label="Remove photo 1" class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-dark-surface-container-low border border-dark-outline-variant flex items-center justify-center text-dark-on-surface">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span>
+              </button>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">Main fridge</span>
+              <span class="font-body text-label-sm text-dark-primary" data-design-text-token="label-sm">READY</span>
+            </div>
+          </article>
+
+          <!-- Suggested slot 2 -->
+          <button type="button" data-slot-name="Fridge door" class="photo-slot rounded-lg bg-dark-surface-container-low border border-dashed border-dark-outline p-gutter-sm flex flex-col gap-gutter-sm text-left hover:bg-dark-surface-container transition-colors duration-state-change">
+            <div class="h-28 w-full rounded bg-dark-surface-container flex flex-col items-center justify-center gap-gutter-xs">
+              <span class="font-body text-headline-md" aria-hidden="true">🍯</span>
+              <span class="font-body text-label-sm text-dark-tertiary" data-design-text-token="label-sm">SUGGESTED</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-xs w-full">
+              <span class="font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">Fridge door</span>
+              <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">+ ADD</span>
+            </div>
+          </button>
+
+          <!-- Suggested slot 3 -->
+          <button type="button" data-slot-name="Pantry shelf" class="photo-slot rounded-lg bg-dark-surface-container-low border border-dashed border-dark-outline p-gutter-sm flex flex-col gap-gutter-sm text-left hover:bg-dark-surface-container transition-colors duration-state-change">
+            <div class="h-28 w-full rounded bg-dark-surface-container flex flex-col items-center justify-center gap-gutter-xs">
+              <span class="font-body text-headline-md" aria-hidden="true">🥫</span>
+              <span class="font-body text-label-sm text-dark-tertiary" data-design-text-token="label-sm">SUGGESTED</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-xs w-full">
+              <span class="font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">Pantry shelf</span>
+              <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">+ ADD</span>
+            </div>
+          </button>
+
+          <!-- Suggested slot 4 -->
+          <button type="button" data-slot-name="Crisper drawer" class="photo-slot rounded-lg bg-dark-surface-container-low border border-dashed border-dark-outline p-gutter-sm flex flex-col gap-gutter-sm text-left hover:bg-dark-surface-container transition-colors duration-state-change">
+            <div class="h-28 w-full rounded bg-dark-surface-container flex flex-col items-center justify-center gap-gutter-xs">
+              <span class="font-body text-headline-md" aria-hidden="true">🥬</span>
+              <span class="font-body text-label-sm text-dark-tertiary" data-design-text-token="label-sm">SUGGESTED</span>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-xs w-full">
+              <span class="font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">Crisper</span>
+              <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">+ ADD</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- Optional context note -->
+      <section class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg">
+        <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">Anything hidden in the back? 📝</span>
+          <input type="text" placeholder="e.g., use up the spinach first, leftover rice ✨" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+        </label>
+      </section>
+
+    </main>
+
+    <!-- Bottom Action Dock -->
+    <footer class="mt-auto bg-dark-surface-container-low border-t border-dark-outline-variant px-page-margin py-gutter-md">
+      <button id="analyze-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="window.location.href=&#39;../03-ai-recipes/AiAssistantRecipes.html&#39;" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-primary text-dark-on-primary font-body text-label-lg border border-dark-primary transition-colors duration-state-change hover:bg-dark-primary-container">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+        <span id="analyze-btn-text" data-design-text-token="label-lg">Find recipes (1 photo) ✨</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    let addedCount = 1;
+    const counterLabel = document.getElementById('photo-counter-label');
+    const analyzeText = document.getElementById('analyze-btn-text');
+
+    function updateCounts() {
+      counterLabel.textContent = `${addedCount} ADDED`;
+      analyzeText.textContent = `Find recipes (${addedCount} ${addedCount === 1 ? 'photo' : 'photos'}) ✨`;
+    }
+
+    document.querySelectorAll('.photo-slot').forEach((slot) => {
+      let active = false;
+      slot.addEventListener('click', () => {
+        active = !active;
+        const box = slot.querySelector('div');
+        const status = slot.querySelector('div:last-child span:last-child');
+        if (active) {
+          addedCount++;
+          slot.classList.remove('border-dashed', 'border-dark-outline');
+          slot.classList.add('border-solid', 'border-dark-primary');
+          box.innerHTML = `<span class="material-symbols-outlined text-[24px] text-dark-primary" aria-hidden="true">check_circle</span><span class="font-body text-label-sm text-dark-primary" data-design-text-token="label-sm">PHOTO ${addedCount}</span>`;
+          status.textContent = 'READY';
+          status.classList.remove('text-dark-on-surface-variant');
+          status.classList.add('text-dark-primary');
+        } else {
+          addedCount--;
+          slot.classList.remove('border-solid', 'border-dark-primary');
+          slot.classList.add('border-dashed', 'border-dark-outline');
+          box.innerHTML = `<span class="material-symbols-outlined text-[24px] text-dark-tertiary" aria-hidden="true">add_circle_outline</span><span class="font-body text-label-sm text-dark-tertiary" data-design-text-token="label-sm">SUGGESTED</span>`;
+          status.textContent = '+ ADD';
+          status.classList.remove('text-dark-primary');
+          status.classList.add('text-dark-on-surface-variant');
+        }
+        updateCounts();
+      });
+    });
+  </script>
+
+
+</body></html>

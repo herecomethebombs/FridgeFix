@@ -1,0 +1,6 @@
+{
+  "name": "PantryLens",
+  "description": "Turn what's in your fridge into dinner. Snap photos of your fridge and pantry to get allergy-safe, personalized recipes and hands-free cooking guidance.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

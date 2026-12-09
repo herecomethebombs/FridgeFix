@@ -1,0 +1,389 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. Preferences &amp; Pantry Staples — PantryLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27d0f912626fa3fe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#10B981',
+        'light-on-primary-container': '#00422B',
+        'light-secondary': '#9D4300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD761A',
+        'light-on-secondary-container': '#5C2400',
+        'light-tertiary': '#855300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E29100',
+        'light-on-tertiary-container': '#523200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FBF4',
+        'light-on-background': '#161D19',
+        'light-surface': '#F4FBF4',
+        'light-surface-dim': '#D4DCD5',
+        'light-surface-bright': '#F4FBF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF6EE',
+        'light-surface-container': '#E8F0E9',
+        'light-surface-container-high': '#E3EAE3',
+        'light-surface-container-highest': '#DDE4DD',
+        'light-on-surface': '#161D19',
+        'light-surface-variant': '#D7E6DB',
+        'light-on-surface-variant': '#3C4A42',
+        'light-outline': '#6C7A71',
+        'light-outline-variant': '#BBCABF',
+        'light-inverse-surface': '#2B322D',
+        'light-inverse-on-surface': '#EBF3EB',
+        'light-inverse-primary': '#4EDEA3',
+        'dark-primary': '#4EDEA3',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#10B981',
+        'dark-on-primary-container': '#00422B',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#EC6A06',
+        'dark-on-secondary-container': '#421800',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#E29100',
+        'dark-on-tertiary-container': '#523200',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1511',
+        'dark-on-background': '#DDE4DD',
+        'dark-surface': '#0E1511',
+        'dark-surface-dim': '#0E1511',
+        'dark-surface-bright': '#343B36',
+        'dark-surface-container-lowest': '#09100C',
+        'dark-surface-container-low': '#161D19',
+        'dark-surface-container': '#1A211D',
+        'dark-surface-container-high': '#242C27',
+        'dark-surface-container-highest': '#2F3632',
+        'dark-on-surface': '#DDE4DD',
+        'dark-surface-variant': '#3C4A42',
+        'dark-on-surface-variant': '#BBCABF',
+        'dark-outline': '#86948A',
+        'dark-outline-variant': '#3C4A42',
+        'dark-inverse-surface': '#DDE4DD',
+        'dark-inverse-on-surface': '#2B322D',
+        'dark-inverse-primary': '#006C49',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Red Hat Text"', '"Noto Color Emoji"', 'sans-serif'],
+        'body': ['"Instrument Sans"', '"Noto Color Emoji"', 'sans-serif'],
+        'label': ['"Instrument Sans"', '"Noto Color Emoji"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Color+Emoji&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-dark-surface border-x border-dark-outline-variant">
+
+    <!-- Sticky Brand & Progress Header -->
+    <header class="sticky top-0 z-10 bg-dark-surface-container-low border-b border-dark-outline-variant px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm pb-gutter-xs border-b border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded border border-dark-primary bg-dark-primary-container/20 flex items-center justify-center" aria-hidden="true">
+            <span class="material-symbols-outlined text-[18px] text-dark-primary">kitchen</span>
+          </div>
+          <span class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">PantryLens</span>
+        </div>
+        <span class="font-body text-label-sm text-dark-primary" data-design-text-token="label-sm">STEP 1 OF 3</span>
+      </div>
+      <div class="grid grid-cols-3 gap-gutter-xs" aria-label="Progress: step 1 of 3">
+        <div class="h-1.5 rounded-full bg-dark-primary"></div>
+        <div class="h-1.5 rounded-full bg-dark-surface-variant"></div>
+        <div class="h-1.5 rounded-full bg-dark-surface-variant"></div>
+      </div>
+      <h1 class="font-headline text-headline-lg-mobile text-dark-on-surface text-balance" data-design-text-token="headline-lg-mobile">
+        Tell us about your meal 🍽️
+      </h1>
+    </header>
+
+    <!-- Main Form Content -->
+    <main class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Section 1: Dietary Restrictions or Preferences -->
+      <section aria-labelledby="dietary-heading" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="dietary-heading" class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">
+            🥗 Dietary preferences
+          </h2>
+          <span class="font-body text-label-sm text-dark-on-surface-variant shrink-0 whitespace-nowrap" data-design-text-token="label-sm">MULTI-SELECT</span>
+        </div>
+        <div class="flex flex-wrap gap-gutter-sm" id="dietary-chips">
+          <button data-component-id="chip-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-primary bg-dark-primary text-dark-on-primary font-body text-label-md transition-colors duration-state-change">
+            <span data-design-text-token="label-md">🥦 Vegetarian</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🌱 Vegan</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🌾 Gluten-free</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🥛 Dairy-free</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🥑 Low-carb</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">✨ No restrictions</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 2: Allergies -->
+      <section aria-labelledby="allergies-heading" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="allergies-heading" class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">
+            🛡️ Any allergies?
+          </h2>
+          <span class="font-body text-label-sm text-dark-secondary shrink-0 whitespace-nowrap" data-design-text-token="label-sm">SAFETY FIRST</span>
+        </div>
+
+        <div class="flex flex-wrap gap-gutter-sm" id="allergy-chips">
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🥜 Peanuts</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🌰 Tree nuts</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🦐 Shellfish</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🫘 Soy</span>
+          </button>
+          <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="diet-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">🌱 Sesame</span>
+          </button>
+        </div>
+
+        <div class="flex items-end gap-gutter-sm">
+          <label data-component-id="input-field-inline" data-component-type="input-field" data-component-variant="text" class="flex-1 flex flex-col gap-gutter-xs">
+            <span class="font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">Other allergy</span>
+            <input id="custom-allergy-input" type="text" placeholder="e.g., mustard, sulfites" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+          </label>
+          <button id="add-allergy-btn" type="button" class="px-gutter-md py-gutter-sm rounded border border-dark-outline bg-dark-surface-container text-dark-on-surface font-body text-label-md hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-md">Add</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 3: How many people -->
+      <section aria-labelledby="servings-heading" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 id="servings-heading" class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">
+            👨‍👩‍👧‍👦 Cooking for
+          </h2>
+          <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+            We&#39;ll scale portions to match
+          </p>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <button id="servings-minus" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Decrease number of people" class="inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">remove</span>
+          </button>
+          <span id="servings-count" class="font-body text-headline-md text-dark-primary tabular-nums min-w-[24px] text-center" data-design-text-token="headline-md">2</span>
+          <button id="servings-plus" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Increase number of people" class="inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">add</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Section 4: Pantry Staples on Hand + Other + Plus button -->
+      <section aria-labelledby="staples-heading" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="staples-heading" class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">
+            🧂 Pantry staples on hand
+          </h2>
+          <span class="font-body text-label-sm text-dark-tertiary shrink-0 whitespace-nowrap" data-design-text-token="label-sm">CHECK ALL</span>
+        </div>
+
+        <fieldset aria-labelledby="staples-heading" data-component-id="checkbox-group" data-component-type="checkbox" data-component-variant="group" class="grid grid-cols-2 gap-gutter-sm">
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="olive-oil" checked class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🫒 Olive oil</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="salt-pepper" checked class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🧂 Salt &amp; pepper</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="garlic" checked class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🧄 Garlic</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="onion" checked class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🧅 Onion</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="butter" class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🧈 Butter</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="flour" class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🌾 Flour</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="soy-sauce" checked class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🥢 Soy sauce</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="rice" checked class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🍚 Rice</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="pasta" class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🍝 Pasta</span>
+          </label>
+          <label class="flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded border border-dark-outline-variant bg-dark-surface-container cursor-pointer hover:bg-dark-surface-container-high">
+            <input type="checkbox" name="staples" value="canned-tomatoes" class="w-4 h-4 rounded-sm border-dark-outline bg-dark-surface-container-lowest text-dark-primary focus:ring-dark-primary">
+            <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">🍅 Tomatoes</span>
+          </label>
+        </fieldset>
+
+        <!-- Dynamic "Other" inputs + Plus button below -->
+        <div class="pt-gutter-sm border-t border-dark-outline-variant flex flex-col gap-gutter-sm">
+          <div id="other-staples-list" class="flex flex-col gap-gutter-sm">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex flex-col gap-gutter-xs">
+              <span class="font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">Other</span>
+              <input type="text" placeholder="e.g., tahini, chili flakes, honey ✨" class="w-full rounded bg-dark-surface-container-lowest border border-dark-outline px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+            </label>
+          </div>
+
+          <button id="add-other-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="self-start inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-dark-surface-container text-dark-primary font-body text-label-md border border-dashed border-dark-primary/60 transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Add another</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Action Dock -->
+    <footer class="mt-auto bg-dark-surface-container-low border-t border-dark-outline-variant px-page-margin py-gutter-md">
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="window.location.href=&#39;../02-photo-upload/PhotoUpload.html&#39;" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded bg-dark-primary text-dark-on-primary font-body text-label-lg border border-dark-primary transition-colors duration-state-change hover:bg-dark-primary-container">
+        <span data-design-text-token="label-lg">Next: Snap your kitchen 📸</span>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    document.querySelectorAll('.diet-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const pressed = chip.getAttribute('aria-pressed') === 'true';
+        chip.setAttribute('aria-pressed', String(!pressed));
+        if (!pressed) {
+          chip.classList.remove('border-dark-outline', 'bg-dark-surface-container', 'text-dark-on-surface');
+          chip.classList.add('border-dark-primary', 'bg-dark-primary', 'text-dark-on-primary');
+        } else {
+          chip.classList.remove('border-dark-primary', 'bg-dark-primary', 'text-dark-on-primary');
+          chip.classList.add('border-dark-outline', 'bg-dark-surface-container', 'text-dark-on-surface');
+        }
+      });
+    });
+
+    const allergyInput = document.getElementById('custom-allergy-input');
+    const allergyList = document.getElementById('allergy-chips');
+    document.getElementById('add-allergy-btn').addEventListener('click', () => {
+      const val = allergyInput.value.trim();
+      if (!val) return;
+      const chip = document.createElement('span');
+      chip.className = 'inline-flex items-center gap-gutter-xs pl-gutter-md pr-gutter-sm py-gutter-xs rounded-full border border-dark-primary bg-dark-primary text-dark-on-primary font-body text-label-md';
+      chip.innerHTML = `<span data-design-text-token="label-md">${val}</span><button type="button" aria-label="Remove ${val}" class="inline-flex items-center justify-center rounded-full p-0.5"><span class="material-symbols-outlined text-[14px]" aria-hidden="true">close</span></button>`;
+      chip.querySelector('button').addEventListener('click', () => chip.remove());
+      allergyList.appendChild(chip);
+      allergyInput.value = '';
+    });
+
+    let count = 2;
+    const countEl = document.getElementById('servings-count');
+    document.getElementById('servings-minus').addEventListener('click', () => {
+      if (count > 1) { count--; countEl.textContent = String(count); }
+    });
+    document.getElementById('servings-plus').addEventListener('click', () => {
+      if (count < 12) { count++; countEl.textContent = String(count); }
+    });
+
+    let otherIndex = 1;
+    const otherList = document.getElementById('other-staples-list');
+    document.getElementById('add-other-btn').addEventListener('click', () => {
+      otherIndex++;
+      const row = document.createElement('div');
+      row.className = 'flex items-center gap-gutter-sm';
+      row.innerHTML = `
+        <input type="text" aria-label="Other pantry staple ${otherIndex}" placeholder="Other staple #${otherIndex}" class="flex-1 rounded bg-dark-surface-container-lowest border border-dark-outline px-gutter-md py-gutter-sm font-body text-body-md text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-1 focus:ring-dark-primary focus:outline-none">
+        <button type="button" aria-label="Remove row" class="inline-flex items-center justify-center w-9 h-9 rounded border border-dark-outline-variant text-dark-on-surface-variant hover:bg-dark-surface-container-high"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span></button>
+      `;
+      row.querySelector('button').addEventListener('click', () => row.remove());
+      otherList.appendChild(row);
+    });
+  </script>
+
+
+</body></html>

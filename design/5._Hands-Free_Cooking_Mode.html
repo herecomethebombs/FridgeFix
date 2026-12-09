@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>5. Hands-Free Cooking Mode — PantryLens</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27d0f912626fa3fe===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#006C49',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#10B981',
+        'light-on-primary-container': '#00422B',
+        'light-secondary': '#9D4300',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD761A',
+        'light-on-secondary-container': '#5C2400',
+        'light-tertiary': '#855300',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#E29100',
+        'light-on-tertiary-container': '#523200',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FBF4',
+        'light-on-background': '#161D19',
+        'light-surface': '#F4FBF4',
+        'light-surface-dim': '#D4DCD5',
+        'light-surface-bright': '#F4FBF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EEF6EE',
+        'light-surface-container': '#E8F0E9',
+        'light-surface-container-high': '#E3EAE3',
+        'light-surface-container-highest': '#DDE4DD',
+        'light-on-surface': '#161D19',
+        'light-surface-variant': '#D7E6DB',
+        'light-on-surface-variant': '#3C4A42',
+        'light-outline': '#6C7A71',
+        'light-outline-variant': '#BBCABF',
+        'light-inverse-surface': '#2B322D',
+        'light-inverse-on-surface': '#EBF3EB',
+        'light-inverse-primary': '#4EDEA3',
+        'dark-primary': '#4EDEA3',
+        'dark-on-primary': '#003824',
+        'dark-primary-container': '#10B981',
+        'dark-on-primary-container': '#00422B',
+        'dark-secondary': '#FFB690',
+        'dark-on-secondary': '#552100',
+        'dark-secondary-container': '#EC6A06',
+        'dark-on-secondary-container': '#421800',
+        'dark-tertiary': '#FFB95F',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#E29100',
+        'dark-on-tertiary-container': '#523200',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1511',
+        'dark-on-background': '#DDE4DD',
+        'dark-surface': '#0E1511',
+        'dark-surface-dim': '#0E1511',
+        'dark-surface-bright': '#343B36',
+        'dark-surface-container-lowest': '#09100C',
+        'dark-surface-container-low': '#161D19',
+        'dark-surface-container': '#1A211D',
+        'dark-surface-container-high': '#242C27',
+        'dark-surface-container-highest': '#2F3632',
+        'dark-on-surface': '#DDE4DD',
+        'dark-surface-variant': '#3C4A42',
+        'dark-on-surface-variant': '#BBCABF',
+        'dark-outline': '#86948A',
+        'dark-outline-variant': '#3C4A42',
+        'dark-inverse-surface': '#DDE4DD',
+        'dark-inverse-on-surface': '#2B322D',
+        'dark-inverse-primary': '#006C49',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Red Hat Text"', '"Noto Color Emoji"', 'sans-serif'],
+        'body': ['"Instrument Sans"', '"Noto Color Emoji"', 'sans-serif'],
+        'label': ['"Instrument Sans"', '"Noto Color Emoji"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Noto+Color+Emoji&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto flex flex-col bg-dark-surface border-x border-dark-outline-variant">
+
+    <!-- Sticky Brand & Step Header -->
+    <header class="sticky top-0 z-10 bg-dark-surface-container-low border-b border-dark-outline-variant px-page-margin py-gutter-md flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-between gap-gutter-sm pb-gutter-xs border-b border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded border border-dark-primary bg-dark-primary-container/20 flex items-center justify-center" aria-hidden="true">
+            <span class="material-symbols-outlined text-[18px] text-dark-primary">kitchen</span>
+          </div>
+          <span class="font-headline text-headline-sm text-dark-on-surface" data-design-text-token="headline-sm">PantryLens</span>
+        </div>
+        <span class="px-gutter-sm py-0.5 rounded-full bg-dark-primary/15 border border-dark-primary/40 font-body text-label-sm text-dark-primary" data-design-text-token="label-sm">COOKING MODE</span>
+      </div>
+
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Exit cooking mode" onclick="window.location.href=&#39;../04-recipe-detail/RecipeDetail.html&#39;" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-container-high">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+        <span id="step-badge" class="font-body text-label-sm text-dark-on-surface-variant uppercase" data-design-text-token="label-sm">STEP 1 OF 4 · WARM WRAPS</span>
+        <span class="w-8" aria-hidden="true"></span>
+      </div>
+
+      <div class="grid grid-cols-4 gap-gutter-xs" id="step-progress" aria-label="Cooking progress">
+        <div class="h-1.5 rounded-full bg-dark-primary"></div>
+        <div class="h-1.5 rounded-full bg-dark-surface-variant"></div>
+        <div class="h-1.5 rounded-full bg-dark-surface-variant"></div>
+        <div class="h-1.5 rounded-full bg-dark-surface-variant"></div>
+      </div>
+    </header>
+
+    <!-- Main Hands-Free Step View -->
+    <main class="flex-1 px-page-margin py-gutter-xl flex flex-col justify-between gap-gutter-xl">
+
+      <!-- Active Step Card -->
+      <section aria-labelledby="active-step-title" class="rounded-xl bg-dark-surface-container-low border border-dark-primary/60 p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <span id="step-pill" class="px-gutter-md py-gutter-xs rounded-full bg-dark-primary/15 border border-dark-primary/40 font-body text-label-md text-dark-primary" data-design-text-token="label-md">
+            🔥 Step 1
+          </span>
+          <span class="font-body text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">SCREEN AWAKE</span>
+        </div>
+
+        <h1 id="active-step-title" class="font-headline text-headline-lg text-dark-on-surface text-balance" data-design-text-token="headline-lg">
+          Blister the cherry tomatoes 🍅
+        </h1>
+
+        <p id="active-step-body" class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Heat 1 tbsp olive oil in a nonstick skillet over medium heat. Add halved cherry tomatoes and cook for 2 minutes until softened and fragrant.
+        </p>
+
+        <div class="pt-gutter-md border-t border-dark-outline-variant flex flex-wrap gap-gutter-sm" id="step-ingredients">
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">🫒 1 tbsp olive oil</span>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">🍅 1/2 cup cherry tomatoes</span>
+        </div>
+      </section>
+
+      <!-- Built-In Step Timer -->
+      <section aria-label="Step timer" class="rounded-xl bg-dark-surface-container border border-dark-secondary/40 p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm text-dark-secondary uppercase" data-design-text-token="label-sm">⏱️ STEP TIMER</span>
+          <span id="timer-display" class="font-headline text-headline-lg text-dark-on-surface tabular-nums" data-design-text-token="headline-lg">02:00</span>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="timer-reset" type="button" aria-label="Reset timer" class="inline-flex items-center justify-center w-11 h-11 rounded-lg bg-dark-surface-container-low border border-dark-outline text-dark-on-surface hover:bg-dark-surface-container-high">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">replay</span>
+          </button>
+          <button id="timer-toggle" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-md rounded-lg bg-dark-secondary text-dark-on-secondary font-body text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">play_arrow</span>
+            <span id="timer-toggle-text" data-design-text-token="label-lg">Start</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Up Next Strip -->
+      <section aria-label="Up next" class="rounded-lg bg-dark-surface-container-low border border-dark-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-body text-label-sm text-dark-tertiary uppercase" data-design-text-token="label-sm">UP NEXT</span>
+          <span id="up-next-text" class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Step 2 · Wilt spinach &amp; scramble eggs 🥬</span>
+        </div>
+        <span class="material-symbols-outlined text-[20px] text-dark-on-surface-variant" aria-hidden="true">chevron_right</span>
+      </section>
+
+    </main>
+
+    <!-- Large Thumb-Friendly Navigation Dock -->
+    <footer class="mt-auto bg-dark-surface-container-low border-t border-dark-outline-variant px-page-margin py-gutter-md grid grid-cols-2 gap-gutter-sm">
+      <button id="prev-step-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-lg rounded-lg bg-dark-surface-container text-dark-on-surface font-body text-label-lg border border-dark-outline hover:bg-dark-surface-container-high disabled:opacity-65" disabled>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">Previous</span>
+      </button>
+      <button id="next-step-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-lg rounded-lg bg-dark-primary text-dark-on-primary font-body text-label-lg border border-dark-primary hover:bg-dark-primary-container">
+        <span id="next-step-label" data-design-text-token="label-lg">Next step</span>
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    const steps = [
+      {
+        pill: '🔥 Step 1',
+        title: 'Blister the cherry tomatoes 🍅',
+        body: 'Heat 1 tbsp olive oil in a nonstick skillet over medium heat. Add halved cherry tomatoes and cook for 2 minutes until softened and fragrant.',
+        ingredients: ['🫒 1 tbsp olive oil', '🍅 1/2 cup cherry tomatoes'],
+        seconds: 120,
+        next: 'Step 2 · Wilt spinach & scramble eggs 🥬'
+      },
+      {
+        pill: '🥬 Step 2',
+        title: 'Wilt spinach & fold in eggs 🥚',
+        body: 'Toss in baby spinach and stir 1 minute until wilted. Pour in whisked eggs, season with salt and pepper, and fold gently until just set.',
+        ingredients: ['🥬 2 cups baby spinach', '🥚 4 large eggs', '🧂 Salt & pepper'],
+        seconds: 180,
+        next: 'Step 3 · Fold in crumbled feta 🧀'
+      },
+      {
+        pill: '🧀 Step 3',
+        title: 'Fold in the crumbled feta',
+        body: 'Remove the skillet from heat and fold in crumbled feta so it softens slightly into creamy pockets without melting completely away.',
+        ingredients: ['🧀 1/3 cup crumbled feta'],
+        seconds: 45,
+        next: 'Step 4 · Warm tortillas & wrap 🌯'
+      },
+      {
+        pill: '🌯 Step 4',
+        title: 'Warm tortillas, wrap & enjoy! 🎉',
+        body: 'Warm flour tortillas for 20 seconds, spoon the filling down the center, roll tightly, and slice in half.',
+        ingredients: ['🫓 2 large flour tortillas'],
+        seconds: 20,
+        next: 'All done! Time to eat ✨'
+      }
+    ];
+
+    let currentStep = 0;
+    let remainingSeconds = steps[0].seconds;
+    let timerInterval = null;
+
+    const badgeEl = document.getElementById('step-badge');
+    const pillEl = document.getElementById('step-pill');
+    const titleEl = document.getElementById('active-step-title');
+    const bodyEl = document.getElementById('active-step-body');
+    const ingEl = document.getElementById('step-ingredients');
+    const timerEl = document.getElementById('timer-display');
+    const upNextEl = document.getElementById('up-next-text');
+    const progressBars = document.getElementById('step-progress').children;
+    const prevBtn = document.getElementById('prev-step-btn');
+    const nextBtn = document.getElementById('next-step-btn');
+    const nextLabel = document.getElementById('next-step-label');
+    const toggleBtn = document.getElementById('timer-toggle');
+    const toggleText = document.getElementById('timer-toggle-text');
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function stopTimer() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+      toggleText.textContent = 'Start';
+    }
+
+    function renderStep() {
+      stopTimer();
+      const s = steps[currentStep];
+      remainingSeconds = s.seconds;
+      badgeEl.textContent = `STEP ${currentStep + 1} OF ${steps.length} · WARM WRAPS`;
+      pillEl.textContent = s.pill;
+      titleEl.textContent = s.title;
+      bodyEl.textContent = s.body;
+      timerEl.textContent = formatTime(remainingSeconds);
+      upNextEl.textContent = s.next;
+      ingEl.innerHTML = s.ingredients
+        .map((item) => `<span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-body text-label-md text-dark-on-surface" data-design-text-token="label-md">${item}</span>`)
+        .join('');
+
+      for (let i = 0; i < progressBars.length; i++) {
+        progressBars[i].className = i <= currentStep
+          ? 'h-1.5 rounded-full bg-dark-primary'
+          : 'h-1.5 rounded-full bg-dark-surface-variant';
+      }
+
+      prevBtn.disabled = currentStep === 0;
+      nextLabel.textContent = currentStep === steps.length - 1 ? 'Finish 🎉' : 'Next step';
+    }
+
+    prevBtn.addEventListener('click', () => {
+      if (currentStep > 0) { currentStep--; renderStep(); }
+    });
+    nextBtn.addEventListener('click', () => {
+      if (currentStep < steps.length - 1) {
+        currentStep++;
+        renderStep();
+      } else {
+        window.location.href = '../04-recipe-detail/RecipeDetail.html';
+      }
+    });
+
+    toggleBtn.addEventListener('click', () => {
+      if (timerInterval) {
+        stopTimer();
+      } else {
+        toggleText.textContent = 'Pause';
+        timerInterval = setInterval(() => {
+          if (remainingSeconds > 0) {
+            remainingSeconds--;
+            timerEl.textContent = formatTime(remainingSeconds);
+          } else {
+            stopTimer();
+          }
+        }, 1000);
+      }
+    });
+
+    document.getElementById('timer-reset').addEventListener('click', () => {
+      stopTimer();
+      remainingSeconds = steps[currentStep].seconds;
+      timerEl.textContent = formatTime(remainingSeconds);
+    });
+  </script>
+
+
+</body></html>
